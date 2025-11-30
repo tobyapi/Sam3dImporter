@@ -2,6 +2,8 @@
 
 Unity で SAM3D Objects の `.ply` ファイルをレンダリングするための軽量なインポーター兼レンダラーです。
 
+[sofa.png](https://github.com/tobyapi/Sam3dImporter/blob/docs/sofa.png)
+
 ## Requirements
 
 * Unity 2021.3 LTS 以降 (ComputeBuffer が動作する環境)
