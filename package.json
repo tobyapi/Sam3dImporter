@@ -1,0 +1,9 @@
+{
+    "author": "tobya",
+    "name": "jp.tobya.sam3dimporter",
+    "version": "0.0.1",
+    "displayName": "SAM3D Importer",
+    "unity": "6000.0",
+    "description": "",
+    "dependencies": { }
+  }
